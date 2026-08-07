@@ -5,7 +5,7 @@ import { docs } from "./content";
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden bg-cocoa pb-32 text-[#fffdf4]">
+    <section className="relative overflow-hidden bg-[#281d1d] pb-56 text-[#fffdf4]">
       <Nav />
       <div className="hero-grid container relative z-10 grid items-center gap-10 pb-14 pt-16 lg:grid-cols-[.82fr_1.18fr] lg:gap-14 lg:pt-24">
         <div>
@@ -21,7 +21,7 @@ export default function Hero() {
           </div>
         </div>
         <div className="relative z-10">
-          <TerminalPanel items={[
+          <TerminalPanel glyphs items={[
             { label: "MAKE YOUR AGENT INSTANT", command: "Copy a prompt to get your agent set up", detail: "Works great with any model, any provider, any editor →" },
             { label: "INSTALL SONIC", command: "curl -fsSL https://raw.githubusercontent.com/dabit3/sonic-agent/main/scripts/install.sh | bash" },
             { label: "START CHATTING", command: "sonic" },

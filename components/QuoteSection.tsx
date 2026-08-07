@@ -15,9 +15,10 @@ export default function QuoteSection() {
         <p className="mono mt-2 text-[10px] tracking-[.13em] text-[#a9a972]">A FORK OF — HERMES AGENT / NOUS RESEARCH</p>
         <div className="mt-16 grid gap-4 text-left md:grid-cols-2">
           {quotes.map((quote) => (
-            <div key={quote} className="rounded-lg border border-[#a9a972]/30 bg-[#5b5b45] p-7 font-serif text-2xl italic leading-snug">
-              {`"${quote}"`}
-              <p className="mono mt-8 text-[10px] not-italic tracking-[.16em] text-[#a9a972]">SONIC AGENT README</p>
+            <div key={quote} className="rounded-xl bg-[#5b5b45] p-8 text-base leading-7 text-[#f3ecdb]">
+              {`“${quote}”`}
+              <p className="mt-7 text-sm font-bold">Sonic Agent README</p>
+              <p className="mt-1 text-sm text-[#a9a972]">dabit3/sonic-agent</p>
             </div>
           ))}
         </div>

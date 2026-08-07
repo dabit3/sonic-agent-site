@@ -12,12 +12,14 @@ export default function FastSection() {
           </p>
         </div>
         <div className="mt-12 max-w-3xl">
-          {speedRows.map(([title, detail], index) => (
-            <div key={title} className={`flex gap-4 border-t border-black/15 py-5 text-base ${index === speedRows.length - 1 ? "border-b" : ""}`}>
-              <span className="mt-1 grid size-4 shrink-0 place-items-center rounded-sm border border-black/50 text-[10px]">✓</span>
-              <p><strong>{title}</strong> <span className="text-[#6d6d70]">{detail}</span></p>
-            </div>
-          ))}
+          <div className="divide-y divide-black/10 border border-black/15 bg-[#faf4e9]">
+            {speedRows.map(([title, detail]) => (
+              <div key={title} className="flex items-center gap-4 px-4 py-4 text-base">
+                <span className="grid size-5 shrink-0 place-items-center rounded-[4px] bg-[#8b8b80] text-[11px] text-white" aria-hidden="true">✓</span>
+                <p><strong>{title}</strong> <span className="text-[#6d6d70]">{detail}</span></p>
+              </div>
+            ))}
+          </div>
           <p className="mono mt-7 text-xs text-[#6d6d70]">Every knob is user-visible in <span className="text-ink">~/.sonic/config.yaml</span>.</p>
           <a className="pill pill-dark mt-8" href={`${repo}#built-for-speed-from-first-principles`}>See the speed profile →</a>
         </div>

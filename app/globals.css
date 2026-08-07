@@ -122,11 +122,25 @@ button:focus-visible {
 
 .pixel {
   position: absolute;
-  width: 12px;
-  height: 12px;
-  background: var(--yellow);
-  box-shadow: 14px 0 var(--red), 0 14px var(--plum), 28px 14px var(--grape);
+  width: 14px;
+  height: 14px;
+  background: var(--orange);
+  box-shadow:
+    16px 0 #74a8b8,
+    0 16px #74a8b8,
+    16px 32px var(--orange),
+    32px 16px var(--orange),
+    32px 48px #74a8b8;
   opacity: 0.9;
+}
+
+.pixel-alt {
+  background: #d9d3a8;
+  box-shadow:
+    16px 0 #d9d3a8,
+    48px 8px #d9d3a8,
+    8px 24px #d9d3a8,
+    40px 28px #d9d3a8;
 }
 
 /* Explicit hero and terminal behavior */

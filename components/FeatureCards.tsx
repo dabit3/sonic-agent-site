@@ -16,18 +16,18 @@ export default function FeatureCards() {
         </div>
         <div className="mt-16 grid gap-4 lg:grid-cols-3">
           {featureCards.map(([label, title, description, command]) => (
-            <article key={label} className="flex min-h-[300px] flex-col rounded-lg border border-white/10 bg-[#1d1a18] p-6">
+            <article key={label} className="flex min-h-[280px] flex-col rounded-xl border border-white/5 bg-[#292929] p-6">
               <EyebrowChip>{label}</EyebrowChip>
-              <h3 className="mt-8 text-2xl font-bold">{title}</h3>
+              <h3 className="mt-7 text-xl font-bold">{title}</h3>
               <p className="mt-3 text-sm leading-6 text-[#a9a9ac]">{description}</p>
-              <div className="mono mt-auto flex justify-between border-t border-white/10 pt-5 text-xs text-[#f3b01c]"><span>{command}</span><span>→</span></div>
+              <div className="mono mt-auto flex items-center justify-between rounded-md bg-[#141414] px-4 py-3.5 text-sm text-[#d7d7d7]"><span>{command}</span><span aria-hidden="true">→</span></div>
             </article>
           ))}
         </div>
-        <div className="mt-10 flex flex-wrap justify-center gap-3">
+        <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
           {["Telegram", "Discord", "Slack", "WhatsApp", "Signal"].map((platform) => (
-            <div key={platform} className="flex items-center gap-2 rounded-md bg-[#f6f3e5] px-4 py-3 text-sm text-ink">
-              <span className="mono grid size-5 place-items-center rounded bg-[#2e1f1f] text-xs text-white">{platform[0]}</span>{platform}
+            <div key={platform} className="flex items-center gap-3 rounded-lg bg-[#38383a] px-5 py-4 text-sm text-[#fffdf4]">
+              <span className="mono grid size-6 place-items-center rounded bg-[#5a25b0] text-xs text-white">{platform[0]}</span>{platform}
             </div>
           ))}
         </div>
